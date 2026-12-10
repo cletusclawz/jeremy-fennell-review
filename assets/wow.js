@@ -6,4 +6,4 @@ const counts=[...document.querySelectorAll('[data-count]')];
 const setFinal=el=>{const n=Number(el.dataset.count),d=Number(el.dataset.decimal||0);el.textContent=n.toFixed(d)+(el.dataset.suffix||'')};
 if(reduce.matches){counts.forEach(setFinal)}else{const co=new IntersectionObserver(entries=>entries.forEach(x=>{if(!x.isIntersecting)return;const el=x.target,n=Number(el.dataset.count),d=Number(el.dataset.decimal||0),start=performance.now(),dur=1100;const tick=t=>{const p=Math.min(1,(t-start)/dur),v=n*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+(el.dataset.suffix||'');if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);co.unobserve(el)}),{threshold:.5});counts.forEach(el=>co.observe(el))}
 document.querySelectorAll('video[data-ambient]').forEach(v=>{if(reduce.matches){v.pause();v.removeAttribute('autoplay')}else{v.play().catch(()=>{})}});
-document.querySelectorAll('.mobile-bar a:last-child').forEach(a=>{a.href=document.documentElement.dataset.root+'sell/';a.textContent='Home Value'});
+document.querySelectorAll('.mobile-bar a:last-child').forEach(a=>{a.href='/sell/';a.textContent='Home Value'});
