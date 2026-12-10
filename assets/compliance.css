@@ -1,0 +1,54 @@
+/* Shared advertising-compliance lockups for all V4 pages. */
+.header-cobrand{display:flex;align-items:center;gap:14px;min-width:max-content;line-height:1}
+.agent-brand{color:#fff;text-decoration:none;white-space:nowrap;font:700 1.55rem/1 var(--serif)}
+.agent-brand em{color:var(--sun);font-style:normal;font-weight:500}
+.brand-divider{display:block;width:1px;height:38px;background:rgba(255,255,255,.42);flex:0 0 1px}
+.broker-brand{display:flex;flex-direction:column;gap:1px;align-items:center;justify-content:center;background:#fff;border-radius:7px;padding:4px 8px;text-decoration:none;color:#214a9f}
+.broker-brand img{display:block;width:auto;height:30px;object-fit:contain}
+.broker-name-text{font:700 1.55rem/1 var(--serif);white-space:nowrap;color:#214a9f}
+.site-header .header-cobrand{flex:0 0 auto}
+.film-nav .header-cobrand{flex:0 0 auto}
+.compliance-legal{color:rgba(255,255,255,.76);font-size:.78rem;line-height:1.55}
+.compliance-legal p{margin:.25rem 0}
+.compliance-legal .licensee-line{color:#fff;font-size:1rem;font-weight:700}
+.licensee-name,.brokerage-name{font:inherit;color:inherit}
+.eho-lockup{display:flex;align-items:center;gap:10px;margin:.65rem 0;color:#fff;font-weight:700}
+.eho-lockup img{display:block;width:auto;height:48px;flex:0 0 auto}
+.updated-line{color:rgba(255,255,255,.82)}
+.site-footer-v4 .compliance-legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-top:24px}
+.site-footer-v4 .media-disclosure{margin-top:12px;color:rgba(255,255,255,.62)}
+.footer .compliance-legal{border-top:1px solid rgba(255,255,255,.16);padding-top:24px;padding-bottom:30px}
+.footer .compliance-legal .licensee-line{color:#fff}
+
+@media(max-width:1100px) and (min-width:851px){
+  .site-header .header-cobrand{gap:9px}.site-header .agent-brand{font-size:1.22rem}.site-header .brand-divider{height:31px}.site-header .broker-brand img{height:24px}.site-header .broker-name-text{font-size:1.22rem}.site-header .broker-brand{padding:3px 6px}
+}
+@media(max-width:920px){
+  .film-nav{gap:18px}
+}
+@media(max-width:850px){
+  .site-header .nav{gap:12px}
+}
+@media(max-width:640px){
+  .film-nav{height:72px;padding:0 14px}
+  .mobile-nav{inset:72px 0 auto}
+  .header-cobrand{gap:9px}
+  .agent-brand{font-size:1.1rem}
+  .brand-divider{height:28px}
+  .broker-brand{border-radius:5px;padding:3px 5px}
+  .broker-brand img{height:24px}
+  .broker-name-text{font-size:1.1rem}
+  .film-nav .nav-menu{padding:8px 11px;font-size:.72rem}
+  .site-header .menu{padding:8px 10px;font-size:.72rem}
+  .compliance-legal .licensee-line{font-size:.92rem}
+  .eho-lockup img{height:44px}
+}
+@media(max-width:350px){
+  .header-cobrand{gap:7px}
+  .agent-brand{font-size:1rem}
+  .brand-divider{height:26px}
+  .broker-brand{padding:3px 4px}
+  .broker-brand img{height:22px}
+  .broker-name-text{font-size:1rem}
+  .film-nav .nav-menu,.site-header .menu{padding:7px 8px;font-size:.66rem}
+}
