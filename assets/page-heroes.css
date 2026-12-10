@@ -1,0 +1,189 @@
+/* Full-bleed real-photo heroes for the 12 supporting pages. */
+.page-hero,
+.twinsburg-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(620px, 76svh, 820px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #132232 !important;
+  color: #fff !important;
+  padding: clamp(64px, 8vh, 104px) 0;
+}
+
+.page-hero::before,
+.twinsburg-hero::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(6, 15, 24, .92) 0%, rgba(9, 20, 31, .82) 36%, rgba(11, 24, 36, .48) 65%, rgba(8, 17, 26, .24) 100%),
+    linear-gradient(0deg, rgba(5, 14, 22, .72) 0%, rgba(8, 18, 28, .05) 54%, rgba(6, 15, 24, .34) 100%);
+  pointer-events: none;
+}
+
+.page-hero::after,
+.twinsburg-hero::after {
+  display: none !important;
+}
+
+.hero-media,
+.hero-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-media {
+  z-index: -1;
+  display: block;
+  margin: 0;
+}
+
+.hero-media img {
+  display: block;
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.page-hero .wrap,
+.twinsburg-hero .wrap {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 44px, 1180px);
+}
+
+.page-hero .wrap > *,
+.twinsburg-hero .wrap > * {
+  max-width: 780px;
+}
+
+.page-hero h1,
+.twinsburg-hero h1 {
+  max-width: 920px !important;
+  margin: .18em 0 .2em;
+  font-size: clamp(3rem, 6vw, 6.2rem) !important;
+  line-height: .94;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+  text-shadow: 0 3px 24px rgba(0, 0, 0, .45);
+}
+
+.page-hero .lead,
+.twinsburg-hero .lead,
+.page-hero .breadcrumbs,
+.twinsburg-hero .breadcrumbs {
+  color: #fff !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .78);
+}
+
+.page-hero .lead,
+.twinsburg-hero .lead {
+  max-width: 720px !important;
+  font-size: clamp(1.04rem, 1.7vw, 1.32rem);
+}
+
+.page-hero .breadcrumbs a,
+.twinsburg-hero .breadcrumbs a {
+  color: #fff;
+}
+
+.page-hero .facts {
+  max-width: 920px;
+  margin-top: 28px;
+  color: #fff;
+}
+
+.page-hero .facts > div {
+  background: rgba(6, 15, 24, .62);
+  border-color: rgba(255, 255, 255, .24);
+  backdrop-filter: blur(8px);
+}
+
+.page-hero .button.dark {
+  background: rgba(7, 17, 26, .76) !important;
+  border-color: rgba(255, 255, 255, .55) !important;
+  color: #fff !important;
+}
+
+.page-hero .button.outline,
+.twinsburg-hero .button.outline {
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, .78) !important;
+  background: rgba(6, 15, 24, .32) !important;
+}
+
+.twinsburg-hero .wrap.split {
+  display: block;
+}
+
+.twinsburg-hero .twins-proof {
+  max-width: 690px;
+  background: rgba(6, 15, 24, .62);
+  border: 1px solid rgba(255, 255, 255, .2);
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 760px) {
+  .page-hero,
+  .twinsburg-hero {
+    min-height: max(760px, 88svh);
+    align-items: flex-end;
+    padding:
+      calc(88px + env(safe-area-inset-top))
+      0
+      calc(112px + env(safe-area-inset-bottom));
+  }
+
+  .page-hero::before,
+  .twinsburg-hero::before {
+    background:
+      linear-gradient(0deg, rgba(5, 13, 21, .96) 0%, rgba(7, 17, 27, .9) 40%, rgba(8, 19, 29, .42) 74%, rgba(5, 13, 21, .28) 100%);
+  }
+
+  .page-hero .wrap,
+  .twinsburg-hero .wrap {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .page-hero h1,
+  .twinsburg-hero h1 {
+    font-size: clamp(2.55rem, 12.5vw, 4rem) !important;
+    line-height: .98;
+  }
+
+  .page-hero .lead,
+  .twinsburg-hero .lead {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .page-hero .facts {
+    display: none;
+  }
+
+  .page-hero .actions,
+  .twinsburg-hero .actions {
+    gap: 10px;
+  }
+
+  .page-hero .button,
+  .twinsburg-hero .button {
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 340px) {
+  .page-hero,
+  .twinsburg-hero {
+    min-height: max(720px, 92svh);
+  }
+
+  .page-hero h1,
+  .twinsburg-hero h1 {
+    font-size: 2.45rem !important;
+  }
+}
