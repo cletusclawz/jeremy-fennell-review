@@ -65,3 +65,10 @@
 @media (max-width:420px){.jf-logo-header{width:34px;height:34px;border-radius:5px}}
 @media (max-width:350px){.jf-logo-header{width:30px;height:30px}}
 @media (max-width:370px){.site-header .header-cobrand{gap:6px}.site-header .jf-logo-header{width:28px;height:28px}}
+/* Header: Jeremy's JF/eXp logo replaces the white eXp panel (Dad 12/10) */
+.broker-brand.jf-broker{background:none;padding:0;border-radius:9px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.broker-brand.jf-broker img{height:70px;width:70px}
+.broker-brand.jf-broker .broker-name-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:900px){.broker-brand.jf-broker img,.site-header .broker-brand.jf-broker img{height:56px;width:56px}}
+@media (max-width:420px){.broker-brand.jf-broker,.site-header .broker-brand.jf-broker{padding:0}.broker-brand.jf-broker img,.site-header .broker-brand.jf-broker img{height:46px;width:46px}}
+@media (max-width:350px){.broker-brand.jf-broker img,.site-header .broker-brand.jf-broker img{height:42px;width:42px}}
