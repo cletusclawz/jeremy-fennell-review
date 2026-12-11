@@ -1,0 +1,27 @@
+.seo-article{background:#fffdf8;color:#202a36}
+.seo-article .intro-grid,.seo-article .two-col{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:clamp(28px,5vw,72px);align-items:start}
+.seo-article h2{font-size:clamp(2.35rem,4.8vw,4.5rem);line-height:1.02;letter-spacing:-.035em;margin:.1em 0 .35em}
+.seo-article h3{font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 .45em}
+.seo-article p,.seo-article li{font-size:1.04rem;line-height:1.72}
+.seo-article .lede{font-size:clamp(1.18rem,2vw,1.5rem);line-height:1.55}
+.decision-card,.monthly-card,.local-card{background:#fff8eb;border:1px solid #dfd1ba;border-radius:20px;padding:clamp(22px,3vw,34px);box-shadow:0 18px 48px rgba(19,34,50,.08)}
+.decision-card ul,.local-card ul{padding-left:1.2em;margin-bottom:0}
+.comparison-wrap{overflow-x:auto;border:1px solid #d8cab0;border-radius:18px;background:#fff}
+.comparison-table{border-collapse:collapse;width:100%;min-width:720px}
+.comparison-table th,.comparison-table td{text-align:left;vertical-align:top;padding:18px;border-bottom:1px solid #e7dcc8;line-height:1.55}
+.comparison-table th{background:#132232;color:#fff;font-family:var(--sans);font-size:.9rem;letter-spacing:.03em}
+.comparison-table tr:last-child td{border-bottom:0}
+.comparison-table td:first-child{font-weight:800;width:18%}
+.scenario-grid,.step-grid,.link-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.scenario-card,.step-card,.link-card{background:#fff;border:1px solid #e4d8c2;border-radius:18px;padding:24px}
+.step-card b{display:block;color:#9a4b34;font:800 .76rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.link-card{display:block;color:#202a36;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.link-card:hover,.link-card:focus-visible{transform:translateY(-3px);box-shadow:0 14px 34px rgba(19,34,50,.12)}
+.link-card span{color:#9a4b34;font-weight:800}
+.monthly-card{background:#132232;color:#fff;border-color:#132232}
+.monthly-card h2,.monthly-card p{color:#fff}
+.faq details{background:#fff;border:1px solid #e4d8c2;border-radius:14px;margin:12px 0;padding:0 20px}
+.faq summary{cursor:pointer;font-weight:800;padding:20px 0}
+.faq details p{padding:0 0 20px;margin:0}
+.inline-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+@media(max-width:840px){.seo-article .intro-grid,.seo-article .two-col{grid-template-columns:1fr}.scenario-grid,.step-grid,.link-grid{grid-template-columns:1fr}.comparison-wrap{margin-right:-14px}.seo-article h2{font-size:clamp(2.25rem,10vw,3.4rem)}}
