@@ -58,3 +58,10 @@
 .jf-logo-footer{display:block;width:132px;margin:0 0 14px}
 .jf-logo-contact{display:block;width:120px;margin:0 0 18px}
 @media (max-width:640px){.jf-logo-footer{width:112px}.jf-logo-contact{width:96px;margin-bottom:14px}}
+/* JF/eXp square tile in the header */
+.jf-logo-header{display:block;flex:0 0 auto;width:48px;height:48px;border-radius:8px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.jf-logo-header img{display:block;width:100%;height:100%}
+@media (max-width:900px){.jf-logo-header{width:40px;height:40px;border-radius:6px}}
+@media (max-width:420px){.jf-logo-header{width:34px;height:34px;border-radius:5px}}
+@media (max-width:350px){.jf-logo-header{width:30px;height:30px}}
+@media (max-width:370px){.site-header .header-cobrand{gap:6px}.site-header .jf-logo-header{width:28px;height:28px}}
