@@ -19,8 +19,8 @@
   z-index: 0;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(6, 15, 24, .92) 0%, rgba(9, 20, 31, .82) 36%, rgba(11, 24, 36, .48) 65%, rgba(8, 17, 26, .24) 100%),
-    linear-gradient(0deg, rgba(5, 14, 22, .72) 0%, rgba(8, 18, 28, .05) 54%, rgba(6, 15, 24, .34) 100%);
+    linear-gradient(90deg, rgba(6,15,24,0.66) 0%, rgba(9,20,31,0.59) 36%, rgba(11,24,36,0.35) 65%, rgba(8,17,26,0.17) 100%),
+    linear-gradient(0deg, rgba(5,14,22,0.52) 0%, rgba(8,18,28,0.04) 54%, rgba(6,15,24,0.24) 100%);
   pointer-events: none;
 }
 
@@ -141,7 +141,7 @@
   .page-hero::before,
   .twinsburg-hero::before {
     background:
-      linear-gradient(0deg, rgba(5, 13, 21, .96) 0%, rgba(7, 17, 27, .9) 40%, rgba(8, 19, 29, .42) 74%, rgba(5, 13, 21, .28) 100%);
+      linear-gradient(0deg, rgba(5,13,21,0.69) 0%, rgba(7,17,27,0.65) 40%, rgba(8,19,29,0.3) 74%, rgba(5,13,21,0.2) 100%);
   }
 
   .page-hero .wrap,
@@ -187,3 +187,6 @@
     font-size: 2.45rem !important;
   }
 }
+
+/* lighten 2026-12-10: keep small text crisp over lighter photos */
+.hero-copy p,.hero-copy .eyebrow,.page-hero p,.page-hero .eyebrow,.breadcrumbs,.breadcrumbs a,.site-header nav a,.scroll-cue,[class*=scroll]{text-shadow:0 1px 3px rgba(0,0,0,.55),0 0 14px rgba(0,0,0,.25)}
