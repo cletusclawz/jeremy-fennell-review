@@ -52,3 +52,9 @@
   .broker-name-text{font-size:1rem}
   .film-nav .nav-menu,.site-header .menu{padding:7px 8px;font-size:.66rem}
 }
+
+/* Jeremy's JF + eXp blue square logo (from his own IMG_7612, cleaned) */
+.jf-logo img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.jf-logo-footer{display:block;width:132px;margin:0 0 14px}
+.jf-logo-contact{display:block;width:120px;margin:0 0 18px}
+@media (max-width:640px){.jf-logo-footer{width:112px}.jf-logo-contact{width:96px;margin-bottom:14px}}
